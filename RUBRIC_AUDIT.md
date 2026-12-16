@@ -5,8 +5,8 @@ Status as of round 1 (2026-12-16, before review). Deadline: Thursday 17 December
 | Criterion | Points | Status | Evidence | Still to do |
 |---|---:|---|---|---|
 | About page | 20 | Done (v1) | `/about`: narrative, facts, how I work, targets | Add photograph; confirm degree titles |
-| At least eight valid work items | 40 | Done: 14 items | `/projects`; each has a title, description, "my part" and the work shown directly (screenshots, charts, tables, formulas) | Vishu to confirm contribution wording on team items |
-| At least three in analytics, business, technology or design | (req.) | Done: all 14 | Categories on `/projects` | — |
+| At least eight valid work items | 40 | Done: 15 items (Round 4) | `/projects`; each has a title, description, "my part" and the work shown directly (screenshots, charts, tables, formulas) | Vishu to confirm contribution wording on team items |
+| At least three in analytics, business, technology or design | (req.) | Done: all 15 | Categories on `/projects` | — |
 | Professional polish | 80 | v1 | Custom design system, real visuals, consistent layout | Round 2 and 3 refinements from feedback |
 | Thoroughness | 40 | v1 | Case studies cover problem, method, results, limits and attribution | Deepen AviLux once Vishu supplies public-safe details |
 | Accuracy and attribution | 20 | v1 | `CONTENT_SOURCES.md`, `/colophon`, team credits and AI-use notes on each case | Vishu review of flagged items (see below) |
@@ -39,3 +39,13 @@ Status as of round 1 (2026-12-16, before review). Deadline: Thursday 17 December
 | Design iterations (10) | Round 1 (typographic), Round 2 (photo, résumés, experience), Round 3 (menu, footer, showcase), each driven by Vishu's feedback, logged in AGENT_LOG.md | |
 | Commit and PR history (20) | 20 commits; Round 3 delivered as a reviewable branch | No pull request existed before Round 3. Open one for round-3 and merge it |
 | Public repo and submission (10) | Repo public, Pages live | Submission links are Vishu's to enter |
+
+
+## Round 4 changes (2026-12-16)
+
+| Criterion | Change |
+|---|---|
+| Work items (40) | 15 items. New: BADM 554 Illinois economic warehouse, a team course project with a verified recommendation, a data chart, verification and sensitivity tables, limitations and a stated individual contribution. |
+| Thoroughness (40) | Analytics now has a data-engineering case (star schema, data contract, independent verification). Counts are computed, so they cannot drift. |
+| Accuracy and attribution (20) | Every figure traced to a team output file in CONTENT_SOURCES.md; teammates credited by role; the private course repository is not linked; AI use disclosed. |
+| Commit and PR history (20) | Round 4 is a separate branch and pull request on top of the merged Round 3 PR. |

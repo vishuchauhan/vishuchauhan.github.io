@@ -84,3 +84,17 @@ Round 1 is complete locally and committed. Next: my review, photograph and feedb
 - Consulting page: three engagement rows with approach diagrams and my contribution. Research page: question, method, finding and limits for three studies with their own charts. Recruiter Mode opens on Business Analytics with four projects, reasons, résumé and contact actions. Decision Lab: reset control, clearer controls and readouts; formulas untouched.
 - Wording: defensive client-confidentiality sentence replaced; header and wordmark label fixed for accessibility; research accent colour darkened for contrast.
 - Workflow: checkout and setup-node bumped one major version (not verified against a live run).
+
+
+## Session 4: Round 4, final targeted enhancement (2026-12-16)
+
+Vishu's brief (summarised): the live Round 3 site works; add the overlooked BADM 554 team project from the university GitHub organisation as a full case study (problem, data, method, implementation, real charts, verified findings, implications, his contribution with team attribution, limitations); integrate it into Projects, analytics categories and Recruiter Mode; consider featuring it; check for other projects hosted outside his account; make project counts dynamic; no redesign; base on the published main; deliver a bundle and PowerShell commands that merge by PR number.
+
+What I did:
+- Read the repository from the zip Vishu attached (the org repo is private, so it could not be cloned directly): the root README, `shared/` outputs (priority ranking, growth signals, verification results, data contract, reconciliation), the build, verification and analysis scripts, the presentation folder and file-level git authorship.
+- Added `/work/illinois-economic-warehouse`, "Which Illinois industries should small-business support target first?". Every number is copied from the team's executed outputs (see CONTENT_SOURCES.md). The chart is drawn by `scripts/make-il-chart.mjs` from `src/content/ilWarehouse.ts`.
+- Attribution: three-person team; Vishu's part (BDS pipeline, warehouse build, independent verification, stakeholder SQL and analysis, reconciliation, revisions, presentation build) matches the repository's team table and file history. Teammates are described by role, not named, following the oil-study precedent. The repository is private to the course organisation, so it is not linked.
+- New capability "Data warehousing & SQL" added to the Business analytics and Data analytics role lists. The project now appears in the top four for both roles.
+- Featured on the homepage in place of Reorder Autopilot (still in Projects and the Decision Lab), so the four featured items cover supply chain, analytics, strategy and finance. New result label: "Independently verified".
+- Project and area counts on the home page, Projects page and route metadata now come from `projects.length`.
+- Other work outside the personal account: only `uvineet53/drone_profiling` (2020, collaborator access) and the private `DSRS_Submission_Vishu` are visible. Chicago LEAD (CGI) and the Bosch project have no materials available to me. None were added; flagged for Vishu.

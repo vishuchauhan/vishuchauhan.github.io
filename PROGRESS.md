@@ -3,7 +3,7 @@
 Last updated: 2026-12-16, Round 3.
 
 ## Completed
-- Round 1: full site, 14 work items, Recruiter Mode, Decision Lab, docs, tests (see TEST_REPORT.md).
+- Round 1: full site, 14 work items (15 after Round 4), Recruiter Mode, Decision Lab, docs, tests (see TEST_REPORT.md).
 - Round 2 P0: portrait + homepage composition; education and experience corrections; client anonymized; OmniPart and oil attribution; four résumé PDFs redacted and integrated (Contact page and Recruiter Mode).
 
 ## Pending
@@ -34,3 +34,4 @@ Last updated: 2026-12-16, Round 3.
 - Done: mobile menu fix with regression tests, footer, homepage evidence strip and showcase, consulting and research previews, Recruiter default view, Decision Lab polish, tests, Lighthouse, docs.
 - Delivered as a bundle with branch `round-3` based on the published main (2eac5ac). Vishu pushes it and opens a pull request.
 - Open: Firefox/WebKit/screen-reader checks, workflow action versions unverified, rotate the exposed NewsAPI key in the old repositories, ShiftSense and BodyStory visuals, final submission links.
+- Round 4: BADM 554 Illinois economic warehouse case study (15 work items), featured on the home page; dynamic project counts; 51 Playwright tests pass. See AGENT_LOG.md Session 4.

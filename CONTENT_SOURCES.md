@@ -60,6 +60,23 @@ Labels:
 | Supply-chain GNN: lost money out of sample | OOS: equity-curve PNGs in `notebooks/`, read visually. No numeric file exists, so no number is quoted. |
 | Regime dashboard: S&P Sharpe 0.17 | IS: screenshot `Screenshot 2026-03-19 203408.png` |
 
+## Course project: BADM 554 warehouse (Round 4)
+
+Source: the team repository `Business-Analytics-at-Gies/badm554-f26-an1-t04` (private course organisation; read from the zip Vishu supplied, last commit 2026-12-10).
+
+| Claim on the site | Source file |
+|---|---|
+| Recommendation (NAICS 62 and 72), decision rule, 14 of 19 qualifying sectors, all chart values | `shared/priority_industries.csv`, `shared/final_stakeholder_query.sql`, README "Final answer" |
+| 14 of 19 sectors in the original M6 CSV; the five missing sectors; counterfactual top two (Manufacturing, Wholesale) | README "What changed since Module 6" and "Why the validation mattered" |
+| 110 checks, 95 derived values, 361 and 513 value comparisons, 5 of 5 synthetic tests, 19-row NULL mismatch and fix | `shared/verification-results.txt`, README "Validation and quality assurance" |
+| Sensitivity table | README "Sensitivity analysis" |
+| Manufacturing employment by source; NAICS 55 gap of 71.06 | `shared/reconciliation.md`, README "Cross-source reconciliation" |
+| BigQuery ~84% fewer bytes processed, bytes billed unchanged | README "BigQuery cost and performance" |
+| Vishu's contribution | README team table; git authorship of `build_warehouse.py`, `verify_warehouse.py`, `final_analysis.py`, `final_stakeholder_query.sql`, `reconciliation.md`, `presentation/build_presentation.js` |
+| AI use | README "AI attribution", `shared/presentation/ai-attribution.md` |
+
+Not published: teammates' names and NetIDs, instructor feedback and grades, the individual feedback memo, the presentation files and the BigQuery project ID.
+
 ## Images
 
 All images are my own project outputs: repository charts and screenshots, or captures made by running the public repositories. No stock or third-party images. Client logos and deck images are not used.

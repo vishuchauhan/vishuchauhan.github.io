@@ -1,7 +1,7 @@
 import { useSearchParams } from 'react-router-dom'
 import { PartsList } from '../components/PartsList'
 import { usePageMeta } from '../components/usePageMeta'
-import { consultingSlugs, projects, researchSlugs } from '../content/projects'
+import { areaCountWord, consultingSlugs, projectCountTitle, projects, researchSlugs } from '../content/projects'
 import { categoryLabel, type Category } from '../content/types'
 import { Link } from 'react-router-dom'
 import { ibcPhases, aviluxQuestions } from '../content/methods'
@@ -15,7 +15,7 @@ const copy = {
   },
   projects: {
     title: 'Selected projects',
-    lede: 'Fourteen work items across five areas. Filter by area, or read the labels: consulting engagement, working application, hackathon prototype, course project or independent research.',
+    lede: `${projectCountTitle} work items across ${areaCountWord} areas. Filter by area, or read the labels: consulting engagement, working application, hackathon prototype, course project or independent research.`,
   },
   research: {
     title: 'Quantitative research',
