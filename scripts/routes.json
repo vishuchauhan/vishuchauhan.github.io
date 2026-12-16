@@ -1,0 +1,137 @@
+[
+ {
+  "path": "/about",
+  "title": "About",
+  "description": "Mechanical engineer, automotive quality operations, MBA (finance) and MS Business Analytics at Illinois."
+ },
+ {
+  "path": "/experience",
+  "title": "Experience",
+  "description": "Consulting roles, automotive operations experience, education and hackathons."
+ },
+ {
+  "path": "/consulting",
+  "title": "Consulting and strategy",
+  "description": "Client engagements with the IBC client and AviLux, and an independent market-entry case."
+ },
+ {
+  "path": "/projects",
+  "title": "Selected projects",
+  "description": "Fourteen work items across supply chain, strategy, analytics, AI and finance."
+ },
+ {
+  "path": "/research",
+  "title": "Quantitative research",
+  "description": "Finance and market studies written up like working papers, including negative results."
+ },
+ {
+  "path": "/lab",
+  "title": "Decision Lab",
+  "description": "Interactive versions of the analytical methods behind my projects."
+ },
+ {
+  "path": "/lab/supplier-slipped",
+  "title": "Decision Lab: Supplier slipped?",
+  "description": "Safety stock, reorder point and the stay-or-switch decision when a supplier slips."
+ },
+ {
+  "path": "/lab/will-plants-share",
+  "title": "Decision Lab: Will plants share?",
+  "description": "The cooperation game behind sharing failure knowledge across plants."
+ },
+ {
+  "path": "/lab/market-entry",
+  "title": "Decision Lab: Is market entry worth it?",
+  "description": "A 10,000-plant Monte Carlo of first-year ROI for predictive maintenance."
+ },
+ {
+  "path": "/lab/options-payoff",
+  "title": "Decision Lab: Options payoff",
+  "description": "Black–Scholes prices and expiry payoffs for four options strategies."
+ },
+ {
+  "path": "/recruiter",
+  "title": "Recruiter Mode",
+  "description": "Pick the role you are hiring for and see the most relevant work first."
+ },
+ {
+  "path": "/contact",
+  "title": "Contact and résumé",
+  "description": "How to reach Vishu Chauhan."
+ },
+ {
+  "path": "/colophon",
+  "title": "How this site was built",
+  "description": "Sources, attribution and AI assistance."
+ },
+ {
+  "path": "/work/ibc-industrial-manufacturer",
+  "title": "Illinois Business Consulting: growth applications for a Fortune 500 manufacturer",
+  "description": "A 12-week Illinois Business Consulting engagement that to identify and prioritize new commercial applications for an industrial manufacturer’s proprietary technology."
+ },
+ {
+  "path": "/work/avilux-drone-delivery",
+  "title": "AviLux: deploying a drone-delivery startup",
+  "description": "Deployment Strategist on a Gies Disruption Lab engagement with AviLux, a drone-delivery startup with mobile charging technology."
+ },
+ {
+  "path": "/work/augury-india-gtm",
+  "title": "Should a predictive-maintenance company enter India?",
+  "description": "An independent market-entry case: a 10,000-run Monte Carlo of plant ROI, a three-year revenue and unit-economics model, and a phased go-to-market plan."
+ },
+ {
+  "path": "/work/omnipart-recon",
+  "title": "OmniPart RECON: linking engineering parts to purchasing spend",
+  "description": "Proposes links between BOM parts and procurement SKUs by checking whether purchases actually track production, then puts ranges on the money and routes each finding to an owner."
+ },
+ {
+  "path": "/work/shiftsense",
+  "title": "ShiftSense: one plant’s failure becomes every plant’s lesson",
+  "description": "A privacy-first app that structures operator shift notes on the device, shares only allowlisted failure fingerprints, and helps leaders decide where engineering hours pay off."
+ },
+ {
+  "path": "/work/reorder-autopilot",
+  "title": "Reorder Autopilot: escalate only the decisions that changed",
+  "description": "An inventory agent that stays silent when supply is normal and escalates one costed decision when a supplier’s lead time or price shifts."
+ },
+ {
+  "path": "/work/oil-market-beauty-contest",
+  "title": "The oil market beauty contest",
+  "description": "Does extreme speculative positioning predict WTI crude reversals? 651 weeks of CFTC, EIA and FRED data, tested out of sample."
+ },
+ {
+  "path": "/work/campusatlas",
+  "title": "CampusAtlas: where your housing budget goes furthest",
+  "description": "An interactive research site on 35,442 home sales near 11 universities, with every figure computed in the browser and checked against an independent pandas build."
+ },
+ {
+  "path": "/work/bodystory",
+  "title": "BodyStory: keeping a patient’s story intact between visits",
+  "description": "A patient-side app that separates what was observed, assumed and confirmed, lets AI record only what it can quote, and leaves urgency to fixed rules."
+ },
+ {
+  "path": "/work/capex-alpha",
+  "title": "CapexAlpha: can capital spending predict returns?",
+  "description": "Three iterations in six days of a capex-signal equity strategy on Indian large caps, and what a critical review of the backtest shows."
+ },
+ {
+  "path": "/work/microstructure-veto",
+  "title": "Filtering noise trades with signaling theory",
+  "description": "A regime-routed multi-strategy engine with a game-theoretic “veto” that blocks trades lacking an institutional footprint."
+ },
+ {
+  "path": "/work/expiry-gamma-field",
+  "title": "Is there a gamma “magnet” on options expiry day?",
+  "description": "Models dealer hedging pressure on NIFTY weekly expiry as a potential field and tests whether its force predicts the next 15 minutes."
+ },
+ {
+  "path": "/work/supply-chain-gnn",
+  "title": "Supply-chain contagion with a graph neural network",
+  "description": "Extracts supplier–customer links from SEC filings, adds inventory build-up, and asks a graph attention network to rank semiconductor and auto stocks through the chip shortage."
+ },
+ {
+  "path": "/work/market-regimes-options",
+  "title": "Market regimes and options strategy prototypes",
+  "description": "Two early prototypes: a hidden-Markov regime dashboard and an LLM-mediated options strategy selector, with an honest account of what they did and did not show."
+ }
+]
