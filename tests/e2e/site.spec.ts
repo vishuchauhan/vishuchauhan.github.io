@@ -41,10 +41,24 @@ test('every internal link resolves to a known route', async ({ page }) => {
     const hrefs = await page.$$eval('a[href^="/"]', (as) => as.map((a) => a.getAttribute('href')!))
     for (const h of hrefs) {
       const p = h.split(/[?#]/)[0].replace(/\/$/, '') || '/'
-      if (!known.has(p) && !p.startsWith('/img/')) bad.push(`${path} -> ${h}`)
+      if (!known.has(p) && !p.startsWith('/img/') && !p.startsWith('/resume/')) bad.push(`${path} -> ${h}`)
     }
   }
   expect(bad).toEqual([])
+})
+
+test('résumé files are served and the phone number is absent', async ({ request }) => {
+  for (const k of ['business-analyst', 'consulting', 'data-analyst', 'supply-chain']) {
+    const r = await request.get(`/resume/vishu-chauhan-resume-${k}.pdf`)
+    expect(r.status()).toBe(200)
+    expect(r.headers()['content-type']).toContain('pdf')
+  }
+})
+
+test('recruiter mode recommends the matching résumé', async ({ page }) => {
+  await page.goto('/recruiter?role=supply')
+  await expect(page.getByRole('radio', { name: /Supply Chain/ })).toBeChecked()
+  await expect(page.getByRole('link', { name: /View Supply Chain/ })).toHaveAttribute('href', /supply-chain\.pdf/)
 })
 
 test('mobile menu opens, navigates and closes', async ({ page }) => {

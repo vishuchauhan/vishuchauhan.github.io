@@ -16,13 +16,13 @@ Last updated: 2026-12-16, Round 2.
 - Original unredacted PDFs are never in the repo. Redaction script is kept outside the repo.
 
 ## Build and tests
-- `npm run build` passes (27 routes). Unit and end-to-end suites: see TEST_REPORT.md for the last full run.
+- Round 2: `npm run build` passes (27 routes); 4 unit tests and 34 Playwright tests pass (two new résumé tests added); no horizontal overflow at 320 px on home, about, experience, consulting, contact, recruiter and three case studies. Lighthouse, screen-reader and Firefox/Safari checks not yet run.
 
 ## Confidentiality audit
 - Client name removed from source, routes, docs and (after rewrite) all commits: see AGENT_LOG.md. Secrets grep of the site: nothing found in Round 1.
 
 ## GitHub deployment
-- Not deployed. See the end-of-round report for authentication status.
+- Not deployed. The sandbox GH_TOKEN is invalid, `gh` cannot authenticate, and the connected GitHub integration lists no repositories, so the repo `vishuchauhan.github.io` could not be created from this session. Next step: Vishu creates the empty public repo (or grants access); then push `main`, enable Pages (Source: GitHub Actions), set the About URL.
 
 ## Resume development
 1. `cd` to the repo, `npm ci`, `npm run build`, `npx vite preview --port 4173`.
