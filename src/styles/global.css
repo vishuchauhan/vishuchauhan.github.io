@@ -1,0 +1,83 @@
+/* Design tokens — see DESIGN_DECISIONS.md
+   Drafting-paper base, ink text, one machinist layout-blue accent.
+   Brass is reserved for finance / quantitative research only. */
+:root {
+  --paper: #f2f3ef;
+  --paper-2: #e8eae4;
+  --sheet: #fbfbf9;
+  --ink: #1a1d21;
+  --graphite: #59626d;
+  --rule: #c8ccd0;
+  --rule-soft: #dcdfe1;
+  --layout: #2340c4;
+  --layout-ink: #1a2f94;
+  --layout-wash: #e3e7f8;
+  --brass: #8c6a23;
+  --brass-wash: #f1ead9;
+  --ok: #2f6b3f;
+  --warn: #9a5b12;
+
+  --sans: 'Archivo Variable', 'Archivo', system-ui, sans-serif;
+  --serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
+
+  /* modular scale, ratio ~1.25 from 1rem (18px root on desktop) */
+  --s-1: 0.8rem;
+  --s0: 1rem;
+  --s1: 1.25rem;
+  --s2: 1.563rem;
+  --s3: 1.953rem;
+  --s4: 2.441rem;
+  --s5: 3.052rem;
+  --s6: clamp(2.6rem, 7.2vw, 6.4rem);
+
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --max: 76rem;
+  --measure: 38em;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+@media (min-width: 1100px) { html { font-size: 17px; } }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-variation-settings: 'wdth' 100;
+  line-height: 1.5;
+  overflow-x: hidden;
+  font-feature-settings: 'tnum' 0;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+a { color: var(--layout-ink); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--layout); text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--layout); outline-offset: 3px; border-radius: 2px; }
+button { font: inherit; color: inherit; }
+::selection { background: var(--layout); color: #fff; }
+
+.skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .6rem 1rem; z-index: 100; }
+.skip:focus { left: 1rem; top: 1rem; }
+
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+.num { font-variant-numeric: tabular-nums; }
+.muted { color: var(--graphite); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Headlines: condensed Archivo is the voice of the site */
+.display, h1, h2, h3 { font-family: var(--sans); margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: var(--s5); font-weight: 760; font-variation-settings: 'wdth' 72; line-height: 1.0; }
+h2 { font-size: var(--s3); font-weight: 720; font-variation-settings: 'wdth' 78; line-height: 1.1; }
+h3 { font-size: var(--s1); font-weight: 650; font-variation-settings: 'wdth' 88; line-height: 1.25; }
+p { margin: 0 0 1em; }
+
+.prose { font-family: var(--serif); font-size: 1.06rem; line-height: 1.68; max-width: var(--measure); }
+.prose p { margin-bottom: 1.05em; }
+.prose ul { padding-left: 1.2em; margin: 0 0 1.1em; }
+.prose li { margin-bottom: .45em; }
+.lede { font-family: var(--serif); font-size: var(--s1); line-height: 1.5; max-width: 34em; color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
