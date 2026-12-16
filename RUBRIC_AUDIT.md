@@ -20,7 +20,7 @@ Status as of round 1 (2026-12-16, before review). Deadline: Thursday 17 December
 2. Maruti Suzuki: exact title and dates.
 3. OmniPart RECON: wording of your contribution versus Garvit's.
 4. Oil study: "author of the extended, published version". Should teammates be named?
-5. IBC client: not named; no funnel counts or criteria published.
+5. IBC client: resolved in Round 2. The client is not named and no funnel counts or criteria are published.
 6. AviLux: the page is deliberately thin. What may be said publicly?
 7. Chicago LEAD / CGI: include or remove?
 8. Augury case: the page says the deck's 73% figure was an error and uses 60.5%. Keep that note?

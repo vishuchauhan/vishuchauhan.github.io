@@ -4,7 +4,7 @@ import { projects } from '../src/content/projects.ts'
 const fixed = [
   ['/about', 'About', 'Mechanical engineer, automotive quality operations, MBA (finance) and MS Business Analytics at Illinois.'],
   ['/experience', 'Experience', 'Consulting roles, automotive operations experience, education and hackathons.'],
-  ['/consulting', 'Consulting and strategy', 'Client engagements with the IBC client and AviLux, and an independent market-entry case.'],
+  ['/consulting', 'Consulting and strategy', 'Client engagements for an industrial manufacturer and AviLux, and an independent market-entry case.'],
   ['/projects', 'Selected projects', 'Fourteen work items across supply chain, strategy, analytics, AI and finance.'],
   ['/research', 'Quantitative research', 'Finance and market studies written up like working papers, including negative results.'],
   ['/lab', 'Decision Lab', 'Interactive versions of the analytical methods behind my projects.'],

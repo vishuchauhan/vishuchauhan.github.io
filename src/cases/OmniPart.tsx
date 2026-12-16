@@ -77,7 +77,7 @@ export default function OmniPart() {
         <p><strong>Limits.</strong> The same team built the generator and the detector, so this is a consistency check, not external validation. The next step is a real ERP extract.</p>
 
         <h2>My part</h2>
-        <p>I built RECON with my teammate Garvit Maheshwari as Team Mavericks. The problem framing comes from my automotive quality work at Maruti Suzuki, as our pitch states. I published and maintain the repository: the Python engine with 18 passing tests, the benchmark, and the offline app. The pitch-deck images were generated with an AI notebook tool.</p>
+        <p>RECON was a two-person entry to the UIUC × Kearney PERLab hackathon, with teammate Garvit Maheshwari as Team Mavericks. I owned the work described on this page: the analytical methodology and mathematical modeling, the technical architecture and software implementation, the benchmark and validation, and the application design. The problem framing comes from my automotive quality work at Maruti Suzuki. I publish and maintain the repository: the Python engine with 18 passing tests, the benchmark and the offline app. The pitch-deck images were generated with an AI notebook tool.</p>
       </div>
     </div>
   )

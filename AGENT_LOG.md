@@ -5,7 +5,7 @@ A record of the AI-assisted development of this site. Agent: Claude (Anthropic),
 ## Session 1: 2026-12-16 (Central time, from about 11:40)
 
 ### Prompt (summary of my brief)
-Build my professional portfolio end to end: research my GitHub, review the IBC the IBC client final deck (supplied as a PDF), use available AviLux context, and build a distinctive, academically complete portfolio. The site needs Recruiter Mode and an Interactive Decision Lab, with no photograph in round 1. Do not modify existing repositories or publish confidential material. Stop after the first functional version for my review.
+Build my professional portfolio end to end: research my GitHub, review the IBC final deck (supplied as a PDF), use available AviLux context, and build a distinctive, academically complete portfolio. The site needs Recruiter Mode and an Interactive Decision Lab, with no photograph in round 1. Do not modify existing repositories or publish confidential material. Stop after the first functional version for my review.
 
 ### What the agent did
 1. **Discovery**
@@ -32,7 +32,7 @@ Build my professional portfolio end to end: research my GitHub, review the IBC t
    - Route prerendering for GitHub Pages.
 7. **Testing.** 4 unit and 32 end-to-end tests; overflow and selector issues were found and fixed. See `TEST_REPORT.md`.
 8. **Corrections made while writing**
-   - Removed invented interview personas from the the IBC client draft.
+   - Removed invented interview personas from the IBC case draft.
    - Softened unverified contribution claims (OmniPart, oil study) pending my confirmation.
    - Corrected the "48.7% without PLI" wording: it is the rate among non-PLI plants, not the result of re-running with PLI switched off.
 
@@ -43,4 +43,24 @@ Shell, Read and Write, PDF reading, memory lookup, GitHub (clone only), Playwrig
 Round 1 is complete locally and committed. Next: my review, photograph and feedback (round 2). Deployment is blocked until the public repository `vishuchauhan.github.io` exists.
 
 ---
-*Rounds 2 and 3 will be logged below with my actual feedback.*
+
+
+## Session 2: 2026-12-16 (Round 2, from about 12:16 Central)
+
+### Feedback received (from Vishu's Round 2 brief)
+- Integrate the professional photograph in an editorial layout; not a circle; natural appearance; optimized.
+- Corrections: MBA (Business Economics, Finance & Analytics, University of Delhi, graduated June 2026); Maruti Suzuki Assistant Manager, Jul 2022 – Jul 2024; MS Business Analytics expected Dec 2027; BodyStory was the Patient-Centered Health Make-a-Thon project; keep Chicago LEAD / CGI.
+- OmniPart RECON: ownership of methodology, modeling, architecture, implementation, benchmarking, validation and app design, acknowledging the two-person hackathon entry.
+- Oil study: do not name teammates; state that it was a team academic project and separate individual contributions.
+- Illinois Business Consulting: do not name the client (describe it as a Fortune 500 industrial manufacturer); do not publish the funnel counts or internal findings; remove the name from files, routes, metadata, docs and Git history.
+- Four résumé versions (Business Analyst default, Consulting, Data Analyst, Supply Chain) in a selector tied to Recruiter Mode, with the phone number removed and no recoverable redaction; supplement experience with Enactus, E-Cell and Growth Coach.
+- Design: premium portfolio, stronger homepage hierarchy, clearer separation of experience, consulting, projects and research; no extra animation, gradients or skill percentages.
+- Host on GitHub directly if possible, only after the confidentiality audit.
+
+### What changed
+- Homepage: headline and body left, portrait plate right (three WebP sizes, 15–45 kB each), a facts strip, then the career route.
+- Experience page split into Professional, Consulting and client work, Leadership and Education, built from the résumé versions.
+- IBC case study rewritten as a method-only page; file, slug, route, copy and docs renamed; Git history rewritten before any push (see PROGRESS.md).
+- Résumé center on Contact and in Recruiter Mode; the closest version is recommended per role.
+- Résumé PDFs: header line redacted with true content removal, rebuilt without the phone number, links re-added; metadata cleared.
+

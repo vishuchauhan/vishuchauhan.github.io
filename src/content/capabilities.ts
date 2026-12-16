@@ -40,14 +40,14 @@ export const roles: Role[] = [
   {
     key: 'supply',
     name: 'Supply chain & operations',
-    pitch: 'Two years in automotive quality operations, then tools that link BOMs to spend and flag supplier drift before it becomes a stock-out.',
+    pitch: 'Two years managing automotive manufacturing operations, then tools that link BOMs to spend and flag supplier drift before it becomes a stock-out.',
     wants: ['procurement', 'inventory', 'reconciliation', 'engineering-judgment', 'optimization', 'validation'],
     experience: ['maruti', 'ibc'],
   },
   {
     key: 'consulting',
     name: 'Management & strategy consulting',
-    pitch: 'A live client engagement with the IBC client, a deployment-strategy role at the Disruption Lab, and market-entry modeling I can defend line by line.',
+    pitch: 'A client engagement for a Fortune 500 industrial manufacturer, a deployment-strategy role at the Disruption Lab, and market-entry modeling I can defend line by line.',
     wants: ['structuring', 'primary-research', 'prioritization', 'financial-modeling', 'storytelling', 'engineering-judgment'],
     experience: ['ibc', 'disruption-lab', 'maruti'],
   },

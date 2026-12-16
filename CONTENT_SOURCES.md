@@ -16,7 +16,7 @@ Labels:
 | Two years in quality operations at Maruti Suzuki; teams of 100+ | SELF: `vishuchauhan/vishuchauhan` README |
 | B.E. Mechanical, Thapar Institute; MBA, Department of Business Economics, University of Delhi; MSBA Foundation track, Illinois, from Fall 2026 | SELF |
 | MBA described as "finance and analytics focus" | SELF: profile README says "MBA in Finance & Analytics". **Needs Vishu's confirmation of the exact degree title.** |
-| IBC Consultant, the IBC client, team roles and workstreams | SELF, plus the final deck (team slide, p.5) |
+| IBC Consultant, role and workstreams | SELF; résumé versions |
 | Disruption Lab Deployment Strategist, AviLux | SELF |
 | Chicago LEAD with CGI; claims-adjuster role focus | SELF. **Needs confirmation that this may be public.** |
 | Email, LinkedIn | Public profile README |
@@ -25,7 +25,7 @@ Labels:
 
 | Claim | Source |
 |---|---|
-| IBC engagement: 12 weeks, method and my role | Résumé versions; the client deck is confidential and not used for public figures |
+| IBC engagement: 12 weeks, weekly client meetings, method | Résumé versions supplied for Round 2. The client deck is confidential and is not used for any public figure, count or name. |
 | AviLux topics (strategy, market, deployment, viability, pricing, targeting, operational economics) | SELF (project brief) |
 | Augury India: Monte Carlo P(positive) 60.5%, mean net $68,954, median payback 10.8 months; 48.7% and 12.1 months among non-PLI plants (n = 7,700) | SIM: `GTM_Consulting_Project/data/monte_carlo_results.csv`, recomputed independently on 2026-12-16 |
 | Augury unit economics (LTV, LTV:CAC, CAC payback), revenue $1.08M / $2.52M / $5.40M | SIM: `financial_model.xlsx` formulas, recomputed by hand (no cached values in the file) |

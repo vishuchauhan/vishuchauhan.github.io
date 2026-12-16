@@ -78,7 +78,7 @@ export default function OilMarket() {
 
         <h2>Rigor and attribution</h2>
         <p>Every number in the deck is traced to a source file in a claim register, and a Wolfram notebook recomputes the headline figures independently (13 of 13 match). Limitations include proxy release dates, revised data vintages, spot rather than futures returns, and no trading costs.</p>
-        <p>This began as the BDI 513 (Data Storytelling) final project of Team 04, Fall 2026. I am the author of the extended, published version, which I released with my teammates' agreement. AI use is disclosed in the project: ChatGPT and Claude Code assisted with framing, code, charts and drafting, while data downloads and notebook runs were done by hand.</p>
+        <p>This was a team academic research project for BDI 513 (Data Storytelling), Fall 2026. My individual contribution is the extended, published version: the repository, the claim register and out-of-sample testing, the independent Wolfram verification and the recommendation framing. I published it with my teammates' agreement. AI use is disclosed in the project: ChatGPT and Claude Code assisted with framing, code, charts and drafting, while data downloads and notebook runs were done by hand.</p>
       </div>
     </div>
   )

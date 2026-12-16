@@ -34,7 +34,7 @@ Environment: Linux, Node 22, Chrome (system install) driven by Playwright 1.66, 
 | Finance ranking put a flawed backtest first | Relevance of in-sample-only studies lowered from 3 to 2; the oil study now leads |
 
 ### Visual review
-Screenshots were reviewed at 1440 px (home, the IBC client case, Decision Lab) and 390 px (home, Decision Lab).
+Screenshots were reviewed at 1440 px (home, IBC case, Decision Lab) and 390 px (home, Decision Lab).
 
 ### Not yet tested
 - Production deployment on GitHub Pages; this needs the repository to exist.

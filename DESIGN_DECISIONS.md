@@ -26,7 +26,7 @@ Layout blue is the machinist's marking dye (Dykem) painted on metal before scrib
 One orchestrated moment: the career route line draws across five stations on load, and the stations fade in along it. It respects `prefers-reduced-motion`. Every other motion responds to user action (hover tints, menu).
 
 ### Different case study formats for different kinds of work
-- **Consulting** (the IBC client, AviLux, Augury): situation, complication and question memo; a numbered phase strip (a real sequence); a screening funnel; tables.
+- **Consulting** (IBC client engagement, AviLux, Augury): situation, complication and question memo; a numbered approach strip (a real sequence); tables.
 - **Products** (OmniPart, ShiftSense, Reorder Autopilot, CampusAtlas, BodyStory): framed real screenshots, formulas, benchmark tables, and an explicit "my part" section.
 - **Research** (oil and the quant studies): an abstract with a brass rule, and a "held up / did not hold" verdict list. Negative results are shown as results.
 
