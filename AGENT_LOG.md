@@ -64,3 +64,8 @@ Round 1 is complete locally and committed. Next: my review, photograph and feedb
 - Résumé center on Contact and in Recruiter Mode; the closest version is recommended per role.
 - Résumé PDFs: header line redacted with true content removal, rebuilt without the phone number, links re-added; metadata cleared.
 
+
+### Session 2, continued (12:44 Central)
+- Feedback: remove team size, funnel counts, criteria and industry findings from all four résumé PDFs; keep university email primary; deploy via GitHub.
+- Résumé IBC bullets rewritten as nonconfidential responsibilities; previews regenerated; text layer and raw bytes re-checked for the phone number and removed figures.
+- Deployment: the remote sandbox cannot use the GitHub CLI installed on Vishu's laptop (its token is invalid and the desktop shell is a separate Linux VM), so a git bundle and PowerShell commands were provided for him to run locally. No push has been made by me.

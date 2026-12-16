@@ -9,6 +9,7 @@ Last updated: 2026-12-16, Round 2.
 ## Pending
 - P1: refine consulting pages further, Recruiter Mode polish, desktop/mobile sweep, GitHub hosting.
 - P2: Lighthouse, accessibility audit, full Playwright run, 250-point rubric audit.
+- Round 3: Lighthouse, accessibility, cross-browser checks, design refinement of consulting pages and Recruiter Mode, final rubric audit.
 
 ## Architecture notes
 - Vite + React + TypeScript; static prerender per route (scripts/prerender-routes.mjs); content in src/content, case studies in src/cases.
@@ -22,6 +23,7 @@ Last updated: 2026-12-16, Round 2.
 - Client name removed from source, routes, docs and (after rewrite) all commits: see AGENT_LOG.md. Secrets grep of the site: nothing found in Round 1.
 
 ## GitHub deployment
+- Résumés carry only nonconfidential IBC descriptions.
 - Not deployed. The sandbox GH_TOKEN is invalid, `gh` cannot authenticate, and the connected GitHub integration lists no repositories, so the repo `vishuchauhan.github.io` could not be created from this session. Next step: Vishu creates the empty public repo (or grants access); then push `main`, enable Pages (Source: GitHub Actions), set the About URL.
 
 ## Resume development
