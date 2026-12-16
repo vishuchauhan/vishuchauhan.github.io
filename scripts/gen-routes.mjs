@@ -14,7 +14,7 @@ const fixed = [
   ['/lab/options-payoff', 'Decision Lab: Options payoff', 'Black–Scholes prices and expiry payoffs for four options strategies.'],
   ['/recruiter', 'Recruiter Mode', 'Pick the role you are hiring for and see the most relevant work first.'],
   ['/contact', 'Contact and résumé', 'How to reach Vishu Chauhan.'],
-  ['/colophon', 'How this site was built', 'Sources, attribution and AI assistance.'],
+  ['/colophon', 'Site credits', 'Sources, attribution, AI assistance and course context.'],
 ].map(([path, title, description]) => ({ path, title, description }))
 const work = projects.map((p) => ({ path: `/work/${p.slug}`, title: p.title, description: p.summary }))
 writeFileSync('scripts/routes.json', JSON.stringify([...fixed, ...work], null, 1))

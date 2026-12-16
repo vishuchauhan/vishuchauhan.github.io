@@ -10,7 +10,7 @@ export function ResumeCenter({ role, roleName }: { role?: RoleKey | null; roleNa
   useEffect(() => setSel(recommended), [recommended])
   const cur = resumes.find((r) => r.key === sel)!
   return (
-    <section className="resume" aria-labelledby="resume-h">
+    <section className="resume" id="resume" aria-labelledby="resume-h">
       <h2 id="resume-h" className="resume__h">Résumé</h2>
       <p className="muted resume__lede">
         {role ? <>For {roleName}, the {resumes.find((r) => r.key === recommended)!.name} version fits best. All four are one page.</> : <>Four one-page versions. The Business Analyst version is the default.</>}
