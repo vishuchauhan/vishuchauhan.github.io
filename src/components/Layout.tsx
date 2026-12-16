@@ -65,7 +65,7 @@ export function Layout() {
             <p className="muted">MS Business Analytics candidate, Gies College of Business, University of Illinois Urbana-Champaign.</p>
           </div>
           <ul className="footer__links">
-            <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+            <li><a href={`mailto:${site.emailSchool}`}>{site.emailSchool}</a></li>
             <li><a href={site.linkedin} rel="noopener">LinkedIn</a></li>
             <li><a href={site.github} rel="noopener">GitHub</a></li>
             <li><Link to="/colophon">How this site was built</Link></li>

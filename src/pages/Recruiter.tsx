@@ -2,7 +2,8 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { usePageMeta } from '../components/usePageMeta'
 import { capByKey, roles } from '../content/capabilities'
 import { projects } from '../content/projects'
-import { experience, education } from '../content/experience'
+import { professional, consulting, leadership, education } from '../content/experience'
+import { ResumeCenter } from '../components/ResumeCenter'
 import { kindLabel, kindTag, type Project, type RoleKey } from '../content/types'
 
 /** Transparent ranking: relevance set by hand per project (0–3), plus overlap with the
@@ -36,7 +37,7 @@ export default function Recruiter() {
   usePageMeta(role ? `Recruiter Mode: ${role.name}` : 'Recruiter Mode', 'Choose the role you are hiring for and see the most relevant work, experience and evidence first.')
 
   const ranked = role ? rankFor(role.key) : []
-  const allEntries = [...experience, ...education]
+  const allEntries = [...professional, ...consulting, ...leadership, ...education]
 
   return (
     <div className="wrap">
@@ -51,7 +52,7 @@ export default function Recruiter() {
         ))}
       </div>
 
-      {!role && <p className="muted">Choose a role to see the tailored view.</p>}
+      {!role && <><p className="muted">Choose a role to see the tailored view.</p><div style={{ marginTop: '3rem' }}><ResumeCenter /></div></>}
 
       {role && (
         <section aria-live="polite" aria-labelledby="fit-title">
@@ -103,9 +104,9 @@ export default function Recruiter() {
                   return <li key={id}><strong>{e.title}</strong><p>{e.org}, {e.when}</p></li>
                 })}
               </ul>
-              <p style={{ marginTop: '1.5rem' }}><Link className="btn btn--layout" to="/contact">Contact and résumé</Link></p>
             </div>
           </div>
+          <div style={{ marginTop: '3rem' }}><ResumeCenter role={role.key} roleName={role.name} /></div>
         </section>
       )}
 
