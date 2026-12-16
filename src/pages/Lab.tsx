@@ -12,7 +12,7 @@ const demos = [
 ]
 
 const usd = (x: number) => `${x < 0 ? '−' : ''}$${Math.abs(Math.round(x)).toLocaleString()}`
-const usdK = (x: number) => `${x < 0 ? '−' : ''}$${Math.round(Math.abs(x) / 1000).toLocaleString()}k`
+const usdK = (x: number) => (Math.abs(x) < 500 ? '$0' : `${x < 0 ? '−' : ''}$${Math.round(Math.abs(x) / 1000).toLocaleString()}k`)
 
 function Slider({ label, value, min, max, step, onChange, fmt = String }: { label: string; value: number; min: number; max: number; step: number; onChange: (v: number) => void; fmt?: (v: number) => string }) {
   const id = label.replace(/\W+/g, '-').toLowerCase()
