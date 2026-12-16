@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { usePageMeta } from '../components/usePageMeta'
-import { education, experience, hackathons, type Entry } from '../content/experience'
+import { consulting, education, hackathons, leadership, professional, type Entry } from '../content/experience'
 import { bySlug } from '../content/projects'
 
 function Timeline({ items }: { items: Entry[] }) {
@@ -31,11 +31,19 @@ export default function Experience() {
     <div className="wrap">
       <header className="page-head">
         <h1>Experience</h1>
-        <p className="lede">Consulting and strategy roles at Illinois, two years in automotive operations before that, and the degrees in between.</p>
+        <p className="lede">Two years running automotive manufacturing operations, a bank analytics internship, client consulting at Illinois, and the leadership roles behind them.</p>
       </header>
       <section className="section" style={{ paddingTop: '1rem' }} aria-labelledby="xp">
-        <h2 id="xp" className="sr-only">Professional and consulting experience</h2>
-        <Timeline items={experience} />
+        <div className="section__head"><h2 id="xp">Professional experience</h2><p>Operations and analytics roles in industry.</p></div>
+        <Timeline items={professional} />
+      </section>
+      <section className="section section--rule" aria-labelledby="cs">
+        <div className="section__head"><h2 id="cs">Consulting and client work</h2><p>Live engagements with real clients, in a team. The case studies describe method and my role, never confidential client material.</p></div>
+        <Timeline items={consulting} />
+      </section>
+      <section className="section section--rule" aria-labelledby="ld">
+        <div className="section__head"><h2 id="ld">Leadership</h2></div>
+        <Timeline items={leadership} />
       </section>
       <section className="section section--rule" aria-labelledby="ed">
         <div className="section__head"><h2 id="ed">Education</h2></div>
