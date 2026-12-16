@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
 import { usePageMeta } from '../components/usePageMeta'
 import { TitleBlock } from '../components/TitleBlock'
-import { PartsList } from '../components/PartsList'
 import { roles } from '../content/capabilities'
+import { bySlug } from '../content/projects'
+import { categoryLabel } from '../content/types'
+import { featured, visuals } from '../content/visuals'
 
 const route = [
   { where: 'Thapar Institute', what: 'Mechanical engineering', note: 'How parts are designed, made and fail.' },
@@ -19,7 +21,6 @@ export default function Home() {
       <section className="hero wrap" aria-labelledby="hero-title">
         <div className="hero__grid">
           <div className="hero__head">
-            <p className="hero__name">Vishu Chauhan</p>
             <h1 id="hero-title" className="hero__title">
               <span>From the shop floor</span>
               <span>to the boardroom.</span>
@@ -35,8 +36,7 @@ export default function Home() {
               fetchPriority="high"
             />
             <figcaption>
-              <strong>Vishu Chauhan</strong>
-              <span>Mechanical engineer, MBA, MS Business Analytics</span>
+              <span>Mechanical engineer. MBA. MS Business Analytics.</span>
             </figcaption>
           </figure>
           <div className="hero__body">
@@ -70,13 +70,40 @@ export default function Home() {
         </ol>
       </section>
 
-      <section className="section section--rule wrap" aria-labelledby="sel-title">
+      <section className="wrap evidence" aria-label="Professional record">
+        <p className="evidence__label">Professional record <span>from my résumé, not simulations</span></p>
+        <dl className="evidence__grid">
+          <div><dt>80%</dt><dd>reduction in rejection costs from process improvements, Maruti Suzuki</dd></div>
+          <div><dt>100+</dt><dd>employees managed day to day on an automotive manufacturing floor</dd></div>
+          <div><dt>1,000+</dt><dd>clients segmented into three profitability groups, HDFC Bank internship</dd></div>
+        </dl>
+      </section>
+
+      <section className="section wrap" aria-labelledby="sel-title">
         <div className="section__head">
-          <h2 id="sel-title">Selected work</h2>
-          <p>Consulting engagements first, then the tools and research behind them. Each entry opens a full case study you can read without leaving the site.</p>
+          <h2 id="sel-title">Featured work</h2>
+          <p>Four projects, each with the evidence it produced. Results are labelled by what they are: simulated, synthetic benchmark or out-of-sample.</p>
         </div>
-        <PartsList slugs={['ibc-industrial-manufacturer', 'omnipart-recon', 'oil-market-beauty-contest', 'augury-india-gtm', 'shiftsense', 'reorder-autopilot']} />
-        <p className="more-link"><Link to="/projects">All fourteen work items</Link></p>
+        <ul className="feat" role="list">
+          {featured.map((f) => {
+            const p = bySlug[f.slug]; const v = visuals[f.slug]
+            return (
+              <li key={f.slug}>
+                <Link className="feat__card" to={`/work/${f.slug}`}>
+                  <img className="feat__img" src={v.src} width={v.w} height={v.h} alt={v.alt} loading="lazy" />
+                  <span className="feat__body">
+                    <span className="feat__cat">{categoryLabel[p.category]}</span>
+                    <span className="feat__title">{p.title}</span>
+                    <span className="feat__problem">{f.problem}</span>
+                    <span className="feat__result"><b>{f.resultKind}</b> {f.result}</span>
+                    <span className="feat__go">Read the case study</span>
+                  </span>
+                </Link>
+              </li>
+            )
+          })}
+        </ul>
+        <p className="more-link"><Link to="/consulting">Consulting engagements</Link> · <Link to="/projects">All fourteen work items</Link> · <Link to="/research">Quantitative research</Link></p>
       </section>
 
       <section className="section section--rule wrap home-split">

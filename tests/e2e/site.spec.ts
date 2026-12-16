@@ -65,7 +65,7 @@ test('mobile menu opens, navigates and closes', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/')
   await page.getByRole('button', { name: 'Menu' }).click()
-  await page.getByRole('navigation', { name: 'Primary' }).getByRole('link', { name: 'Decision Lab' }).click()
+  await page.locator('#mobile-nav').getByRole('link', { name: 'Decision Lab', exact: true }).click()
   await expect(page).toHaveURL(/\/lab$/)
   await expect(page.getByRole('button', { name: 'Menu' })).toBeVisible()
 })
