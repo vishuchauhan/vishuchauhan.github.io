@@ -37,5 +37,5 @@ Status as of round 1 (2026-12-16, before review). Deadline: Thursday 17 December
 | Accuracy and attribution (20) | Numbers traced to files; client anonymized; team attribution corrected; credits page | Résumé claims come from Vishu and were not independently verified |
 | Desktop and mobile (10) | No overflow at 320 px; 11 menu tests; Vishu's phone report drove the menu fix | Only Chrome automated |
 | Design iterations (10) | Round 1 (typographic), Round 2 (photo, résumés, experience), Round 3 (menu, footer, showcase), each driven by Vishu's feedback, logged in AGENT_LOG.md | |
-| Commit and PR history (20) | 25+ commits on main; Round 3 delivered as a reviewable branch | No pull request existed before Round 3. Open one for round-3 and merge it |
+| Commit and PR history (20) | 20 commits; Round 3 delivered as a reviewable branch | No pull request existed before Round 3. Open one for round-3 and merge it |
 | Public repo and submission (10) | Repo public, Pages live | Submission links are Vishu's to enter |
