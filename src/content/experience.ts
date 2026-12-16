@@ -77,9 +77,10 @@ export const consulting: Entry[] = [
     title: 'Student team lead',
     when: 'Sep 2026 – present',
     points: [
-      'Lead a student team structuring an open-ended brief into three workstreams (calibration failure risk, fault-code co-occurrence, survival analysis) to forecast component failures.',
-      'Rebuilt clean vehicle histories from unreliable keys and invalid timestamps, and defined a repeat-fault proxy target (26% baseline) where no repair labels existed.',
+      'Lead a student team on a client-led diagnostics analytics practicum, structuring an open-ended brief into focused analytical workstreams.',
+      'Profiled sample data for reliability, rebuilt vehicle-level histories, and defined a proxy target where no repair labels existed.',
     ],
+    work: ['automotive-predictive-maintenance'],
   },
 ]
 

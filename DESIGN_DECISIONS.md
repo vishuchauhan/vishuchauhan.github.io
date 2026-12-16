@@ -49,3 +49,10 @@ As briefed, the hero is typographic. The photograph will be integrated in round 
 - Homepage hierarchy: headline and introduction, portrait, facts, professional record (labelled as real, not simulated), then four featured projects whose results are each labelled simulated, synthetic benchmark or out-of-sample.
 - Consulting shows an approach diagram for each engagement instead of a list, and research shows question, method, finding and limits so null results are as visible as positive ones.
 - Condensed display type is limited to headings, numbers and short labels; running text uses the serif or the regular sans.
+
+
+## Round 5: confidential case studies
+
+- A confidential case uses the normal case layout, but its key-result line says the findings are confidential rather than showing a number.
+- Visuals are original and synthetic, never redrawn from client material. The workflow reuses the existing numbered-phase pattern (six columns on desktop, stacked on mobile). The network is a small hand-built SVG in the site palette, with a dashed "Synthetic example" tag, an in-chart "Synthetic data" note and a caption saying it is unrelated to client findings.
+- The isolated node is drawn hollow and dashed, so the difference between a recurring pattern and an isolated observation does not depend on colour alone.

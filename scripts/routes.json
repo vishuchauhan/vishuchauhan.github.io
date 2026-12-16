@@ -17,7 +17,7 @@
  {
   "path": "/projects",
   "title": "Selected projects",
-  "description": "Fifteen work items across supply chain, strategy, analytics, AI and finance."
+  "description": "Sixteen work items across supply chain, strategy, analytics, AI and finance."
  },
  {
   "path": "/research",
@@ -98,6 +98,11 @@
   "path": "/work/oil-market-beauty-contest",
   "title": "The oil market beauty contest",
   "description": "Does extreme speculative positioning predict WTI crude reversals? 651 weeks of CFTC, EIA and FRED data, tested out of sample."
+ },
+ {
+  "path": "/work/automotive-predictive-maintenance",
+  "title": "Automotive Predictive Maintenance & Diagnostics Analytics",
+  "description": "A client-led MSBA practicum with a global automotive technology company, exploring whether historical vehicle diagnostic records can support proactive maintenance decisions."
  },
  {
   "path": "/work/illinois-economic-warehouse",
