@@ -26,3 +26,16 @@ Status as of round 1 (2026-12-16, before review). Deadline: Thursday 17 December
 8. Augury case: the page says the deck's 73% figure was an error and uses 60.5%. Keep that note?
 9. BodyStory: was it your Make-a-Thon project? The site does not currently link them.
 10. Résumé: supply a PDF if you want it downloadable.
+
+## Round 3 audit (evidence as of 2026-12-16, before submission)
+| Criterion | Evidence | Gap |
+|---|---|---|
+| About page (20) | /about: background, approach, facts, photograph on the home page | Reviewer judgment |
+| Work items (40) | 14 items; each has title, description, role and the work shown on the page; 5 consulting/business, 5+ technical/design | Two items (ShiftSense, BodyStory) have fewer images than others |
+| Professional polish (80) | Round 3 redesign of the hero, showcase, consulting, research, Recruiter and Lab; Lighthouse 97-100 on checked pages | Not tested in Firefox or Safari; no screen-reader pass |
+| Thoroughness (40) | Case studies, limits and sources on every item; CONTENT_SOURCES.md | |
+| Accuracy and attribution (20) | Numbers traced to files; client anonymized; team attribution corrected; credits page | Résumé claims come from Vishu and were not independently verified |
+| Desktop and mobile (10) | No overflow at 320 px; 11 menu tests; Vishu's phone report drove the menu fix | Only Chrome automated |
+| Design iterations (10) | Round 1 (typographic), Round 2 (photo, résumés, experience), Round 3 (menu, footer, showcase), each driven by Vishu's feedback, logged in AGENT_LOG.md | |
+| Commit and PR history (20) | 20 commits; Round 3 delivered as a reviewable branch | No pull request existed before Round 3. Open one for round-3 and merge it |
+| Public repo and submission (10) | Repo public, Pages live | Submission links are Vishu's to enter |

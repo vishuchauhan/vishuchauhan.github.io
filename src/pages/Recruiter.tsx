@@ -3,6 +3,7 @@ import { usePageMeta } from '../components/usePageMeta'
 import { capByKey, roles } from '../content/capabilities'
 import { projects } from '../content/projects'
 import { professional, consulting, leadership, education } from '../content/experience'
+import { site } from '../content/site'
 import { ResumeCenter } from '../components/ResumeCenter'
 import { kindLabel, kindTag, type Project, type RoleKey } from '../content/types'
 
@@ -32,7 +33,7 @@ function Bar({ n }: { n: number }) {
 
 export default function Recruiter() {
   const [params, setParams] = useSearchParams()
-  const key = (params.get('role') as RoleKey) || null
+  const key = ((params.get('role') as RoleKey) || 'ba') as RoleKey
   const role = roles.find((r) => r.key === key) ?? null
   usePageMeta(role ? `Recruiter Mode: ${role.name}` : 'Recruiter Mode', 'Choose the role you are hiring for and see the most relevant work, experience and evidence first.')
 
@@ -52,32 +53,32 @@ export default function Recruiter() {
         ))}
       </div>
 
-      {!role && <><p className="muted">Choose a role to see the tailored view.</p><div style={{ marginTop: '3rem' }}><ResumeCenter /></div></>}
-
+      
       {role && (
         <section aria-live="polite" aria-labelledby="fit-title">
           <h2 id="fit-title" style={{ marginBottom: '.6rem' }}>For a {role.name.toLowerCase()} role</h2>
-          <p className="lede" style={{ marginBottom: '2rem' }}>{role.pitch}</p>
+          <p className="lede" style={{ marginBottom: '1.25rem' }}>{role.pitch}</p>
+          <p className="recruiter-cta"><Link className="btn btn--layout" to="/contact">Contact Vishu about this role</Link><a className="btn" href={`mailto:${site.emailSchool}?subject=${encodeURIComponent('Opportunity: ' + role.name)}`}>Email directly</a></p>
 
           <div className="match">
             <div>
-              <h3 style={{ marginBottom: '.8rem' }}>Most relevant work</h3>
+              <h3 style={{ marginBottom: '.8rem' }}>Recommended projects</h3>
               <ul className="parts" role="list">
-                {ranked.slice(0, 6).map(({ p, fit, matched }: { p: Project; fit: number; matched: string[] }) => (
+                {ranked.slice(0, 4).map(({ p, fit, matched }: { p: Project; fit: number; matched: string[] }) => (
                   <li key={p.slug}>
                     <Link className="part" to={`/work/${p.slug}`} style={{ gridTemplateColumns: '1fr' }}>
                       <span className="part__title">{p.title}</span>
                       <span className="part__sum">{p.headline ?? p.summary}</span>
-                      <span className="why">Relevance <Bar n={fit} />{matched.length > 0 && <><br />Shows {matched.map((m) => capByKey[m].name.toLowerCase()).join(', ')}</>}</span>
+                      <span className="why">Relevance <Bar n={fit} />{matched.length > 0 && <><br />Why it fits: shows {matched.map((m) => capByKey[m].name.toLowerCase()).join(', ')}</>}</span>
                       <span className="part__meta"><span className={`tag ${kindTag[p.kind]}`}>{kindLabel[p.kind]}</span></span>
                     </Link>
                   </li>
                 ))}
               </ul>
-              {ranked.length > 6 && (
+              {ranked.length > 4 && (
                 <details style={{ marginTop: '1rem' }}>
-                  <summary>{ranked.length - 6} more related items</summary>
-                  <ul>{ranked.slice(6).map(({ p }) => <li key={p.slug}><Link to={`/work/${p.slug}`}>{p.title}</Link></li>)}</ul>
+                  <summary>{ranked.length - 4} more related items</summary>
+                  <ul>{ranked.slice(4).map(({ p }) => <li key={p.slug}><Link to={`/work/${p.slug}`}>{p.title}</Link></li>)}</ul>
                 </details>
               )}
             </div>

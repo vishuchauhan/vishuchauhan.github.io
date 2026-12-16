@@ -1,6 +1,6 @@
 # PROGRESS
 
-Last updated: 2026-12-16, Round 2.
+Last updated: 2026-12-16, Round 3.
 
 ## Completed
 - Round 1: full site, 14 work items, Recruiter Mode, Decision Lab, docs, tests (see TEST_REPORT.md).
@@ -29,3 +29,8 @@ Last updated: 2026-12-16, Round 2.
 ## Resume development
 1. `cd` to the repo, `npm ci`, `npm run build`, `npx vite preview --port 4173`.
 2. Read this file and AGENT_LOG.md. Do not re-run Round 1 research.
+
+## Round 3 status
+- Done: mobile menu fix with regression tests, footer, homepage evidence strip and showcase, consulting and research previews, Recruiter default view, Decision Lab polish, tests, Lighthouse, docs.
+- Delivered as a bundle with branch `round-3` based on the published main (2eac5ac). Vishu pushes it and opens a pull request.
+- Open: Firefox/WebKit/screen-reader checks, workflow action versions unverified, rotate the exposed NewsAPI key in the old repositories, ShiftSense and BodyStory visuals, final submission links.

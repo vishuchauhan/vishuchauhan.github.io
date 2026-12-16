@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link, NavLink, useParams } from 'react-router-dom'
 import { usePageMeta } from '../components/usePageMeta'
 import { N, reorder, SKU1003, game, GAME_DEFAULTS, roiSim, ROI_DEFAULTS, legs, payoffAt, bs, type GameParams, type Strategy } from '../lab/models'
@@ -249,6 +249,8 @@ export default function Lab() {
   const d = demos.find((x) => x.id === demo) ?? demos[0]
   usePageMeta(`Decision Lab: ${d.name}`, 'Interactive versions of the analytical methods behind my projects: inventory decisions, cooperation incentives, market-entry ROI and options payoffs.')
   const Body = bodies[d.id]
+  const [runs, setRuns] = useState(0)
+  useEffect(() => setRuns(0), [d.id])
   return (
     <div className="wrap">
       <header className="page-head">
@@ -258,8 +260,11 @@ export default function Lab() {
       <nav className="lab-nav" aria-label="Demonstrations">
         {demos.map((x) => <NavLink key={x.id} to={`/lab/${x.id}`} className={() => (x.id === d.id ? 'active' : '')}>{x.name}</NavLink>)}
       </nav>
-      <h2 style={{ marginBottom: '1.2rem' }}>{d.name}</h2>
-      <Body />
+      <div className="lab-head">
+        <h2>{d.name}</h2>
+        <button type="button" className="btn lab-reset" onClick={() => setRuns((n) => n + 1)}>Reset to defaults</button>
+      </div>
+      <Body key={`${d.id}-${runs}`} />
     </div>
   )
 }

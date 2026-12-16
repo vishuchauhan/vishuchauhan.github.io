@@ -3,12 +3,7 @@
    describes problem, method and my role only: no applications, scores, counts, products,
    market figures or target companies. */
 
-const phases = [
-  { name: 'Landscape mapping', did: 'Scan target industries for recurring technical problems the client’s proprietary technology could address.' },
-  { name: 'Opportunity assessment', did: 'Build a weighted scoring framework with the client and use it to compare every candidate application.' },
-  { name: 'Opportunity deep-dive', did: 'Market research, expert interviews and a competitive and feasibility check on the shortlist.' },
-  { name: 'Strategic roadmap', did: 'Compare validated opportunities, define priorities and set go / no-go gates for the next stage.' },
-]
+import { ibcPhases as phases } from '../content/methods'
 
 export default function IndustrialManufacturer() {
   return (
