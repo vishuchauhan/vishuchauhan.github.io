@@ -91,3 +91,42 @@ test('decision lab controls change outputs', async ({ page }) => {
   await page.getByLabel(/s: incentive/).fill('8')
   await expect(page.locator('.verdict')).toContainText('dominant strategy')
 })
+
+test('home shows the professional record and four featured projects with real images', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByLabel('Professional record')).toContainText('80%')
+  const cards = page.locator('.feat__card')
+  await expect(cards).toHaveCount(4)
+  for (const img of await page.locator('.feat__img').all()) await img.scrollIntoViewIfNeeded()
+  await page.waitForFunction(() => [...document.querySelectorAll('.feat__img')].every((i) => (i as HTMLImageElement).complete))
+  const broken = await page.$$eval('.feat__img', (imgs) => imgs.filter((i) => !(i as HTMLImageElement).complete || (i as HTMLImageElement).naturalWidth === 0).length)
+  expect(broken).toBe(0)
+})
+
+test('recruiter mode opens on Business Analytics and every role renders four projects and a résumé', async ({ page }) => {
+  await page.goto('/recruiter')
+  await expect(page.getByRole('button', { name: /Business analytics/i })).toHaveAttribute('aria-pressed', 'true')
+  for (const key of ['supply', 'consulting', 'ba', 'ds', 'finance', 'ai']) {
+    await page.goto(`/recruiter?role=${key}`)
+    await expect(page.locator('.match .parts > li')).toHaveCount(4)
+    await expect(page.getByRole('link', { name: /Contact Vishu/ })).toBeVisible()
+    await expect(page.getByRole('radio', { checked: true })).toHaveCount(1)
+  }
+})
+
+test('consulting and research pages show previews', async ({ page }) => {
+  await page.goto('/consulting')
+  await expect(page.locator('.eng__row')).toHaveCount(3)
+  await page.goto('/research')
+  await expect(page.locator('.rp__item')).toHaveCount(3)
+  await expect(page.locator('.rp__item').first()).toContainText('Limits')
+})
+
+test('decision lab reset restores defaults', async ({ page }) => {
+  await page.goto('/lab/supplier-slipped')
+  const lt = page.locator('#lead-time-days-')
+  const before = await lt.inputValue()
+  await lt.fill('28')
+  await page.getByRole('button', { name: 'Reset to defaults' }).click()
+  expect(await page.locator('#lead-time-days-').inputValue()).toBe(before)
+})

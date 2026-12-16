@@ -98,7 +98,7 @@ function ConsultingFeature() {
       <article className="eng__row">
         <div className="eng__text">
           <p className="eng__kind">Independent market-entry case · simulated results</p>
-          <h2><Link to="/work/augury-india-gtm">Augury India: go-to-market for an industrial-AI company</Link></h2>
+          <h2><Link to="/work/augury-india-gtm">{bySlug['augury-india-gtm'].title}</Link></h2>
           <p>{bySlug['augury-india-gtm'].summary}</p>
           <p className="eng__mine"><b>Headline</b> {bySlug['augury-india-gtm'].headline}</p>
           <Link className="btn" to="/work/augury-india-gtm">Read the case study</Link>

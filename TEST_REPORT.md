@@ -40,3 +40,11 @@ Screenshots were reviewed at 1440 px (home, IBC case, Decision Lab) and 390 px (
 - Production deployment on GitHub Pages; this needs the repository to exist.
 - Lighthouse scores, Firefox and Safari.
 - Screen-reader walkthrough; so far only semantic structure and labels have been checked.
+
+## Round 3 (2026-12-16), actual results
+- Unit tests: 4 of 4 pass. Production build: passes, 27 routes prerendered.
+- Browser tests (Playwright, system Chrome): 49 of 49 pass. They include 11 mobile-menu regression tests (320, 375, 390, 430, 768, 1024 px; opaque and full-viewport panel; every item present and at least 44 px; short-viewport scrolling; navigation across pages; Escape and focus; closing at desktop width), all route loads, internal links, four résumé downloads, all six Recruiter roles, Decision Lab controls and reset, and featured images.
+- Overflow: no horizontal overflow at 320 px on 13 pages checked.
+- Lighthouse (mobile preset, local preview): home 100/100/100/100 (performance, accessibility, best practices, SEO); consulting 99/100/100/100; research 99/100/100/100 after a contrast fix; Decision Lab (supplier demo) 88/100/100/100; recruiter, contact and one case study 100/100/100/100. One early home run scored 97 for accessibility because contrast was sampled mid-animation; the route fade was changed to movement only and three later runs scored 100.
+- Not performed: Firefox and WebKit (no browsers installed in the sandbox, and downloads are blocked), a screen-reader walkthrough, real-device testing other than Vishu's own phone report, and verification of the updated workflow action versions on GitHub.
+- The mobile-menu tests were written against the fixed implementation; they were not run against the broken one.

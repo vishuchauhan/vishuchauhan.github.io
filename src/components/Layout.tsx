@@ -66,7 +66,7 @@ export function Layout() {
       <a className="skip" href="#main">Skip to content</a>
       <header className="masthead">
         <div className="wrap masthead__row">
-          <Link to="/" className="wordmark" aria-label="Vishu Chauhan, home">
+          <Link to="/" className="wordmark">
             <span className="wordmark__name">Vishu Chauhan</span>
             <span className="wordmark__role">MS Business Analytics, Illinois</span>
           </Link>

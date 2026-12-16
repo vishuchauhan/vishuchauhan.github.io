@@ -23,7 +23,7 @@
 }
 @keyframes draw-h { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes draw-v { from { transform: scaleY(0); } to { transform: scaleY(1); } }
-@keyframes stop-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes stop-in { from { transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
 .more-link { margin-top: 1.25rem; font-weight: 600; }
 
@@ -287,7 +287,7 @@
 .rp__item h2 a { color: var(--ink); text-decoration: none; }
 .rp dl { margin: 0; display: grid; gap: .6rem; }
 .rp dl > div { display: grid; grid-template-columns: 5.5rem 1fr; gap: .75rem; font-size: .95rem; }
-.rp dt { font-weight: 650; color: var(--brass); font-size: .82rem; padding-top: .1rem; }
+.rp dt { font-weight: 650; color: #6f5114; font-size: .82rem; padding-top: .1rem; }
 .rp dd { margin: 0; max-width: 36em; }
 @media (max-width: 480px) { .rp dl > div { grid-template-columns: 1fr; gap: .1rem; } }
 

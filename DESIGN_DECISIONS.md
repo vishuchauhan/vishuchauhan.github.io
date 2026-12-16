@@ -42,3 +42,10 @@ As briefed, the hero is typographic. The photograph will be integrated in round 
 - Semantic headings and lists; `aria-pressed` on filters and role buttons.
 - Charts have `role="img"` labels and readout tables alongside.
 - Layout tested responsive from 320 px.
+
+## Round 3
+- Mobile navigation is a separate panel outside the header. A fixed element inside a filtered, transformed or perspective ancestor is positioned against that ancestor; raising z-index cannot fix this.
+- The footer carries a short personal statement; attribution and AI-use notes live on the Site credits page, in README.md and in AGENT_LOG.md.
+- Homepage hierarchy: headline and introduction, portrait, facts, professional record (labelled as real, not simulated), then four featured projects whose results are each labelled simulated, synthetic benchmark or out-of-sample.
+- Consulting shows an approach diagram for each engagement instead of a list, and research shows question, method, finding and limits so null results are as visible as positive ones.
+- Condensed display type is limited to headings, numbers and short labels; running text uses the serif or the regular sans.

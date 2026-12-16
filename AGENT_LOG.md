@@ -69,3 +69,18 @@ Round 1 is complete locally and committed. Next: my review, photograph and feedb
 - Feedback: remove team size, funnel counts, criteria and industry findings from all four résumé PDFs; keep university email primary; deploy via GitHub.
 - Résumé IBC bullets rewritten as nonconfidential responsibilities; previews regenerated; text layer and raw bytes re-checked for the phone number and removed figures.
 - Deployment: the remote sandbox cannot use the GitHub CLI installed on Vishu's laptop (its token is invalid and the desktop shell is a separate Linux VM), so a git bundle and PowerShell commands were provided for him to run locally. No push has been made by me.
+
+## Session 3: 2026-12-16 (Round 3, from about 16:09 Central)
+
+### Feedback received (Vishu's Round 3 brief, after reviewing the deployed site on desktop and his phone)
+- Mobile menu broken: tapping Menu changes the button to Close, but only part of the Consulting link shows, the panel is clipped and the homepage shows through (screenshot supplied).
+- Footer sentence about React, AI assistance and ACCY 593 reads like a university assignment; replace with a personal philosophy, keep disclosures on the credits page and in the documentation.
+- Site is too text-heavy and reads like an academic directory; wants project evidence, a showcase, a distinctive consulting page, visual research previews, a useful default Recruiter view, a more professional Decision Lab, less empty space above the hero, a more proportionate portrait and a verified evidence strip.
+
+### What changed
+- Mobile navigation: confirmed the cause. The sticky header had a backdrop filter, which makes it the containing block for fixed-position descendants, so the nested panel was sized and clipped to the header. Fix: the panel is now a sibling of the header (no filtered ancestor), the header is opaque, and the panel uses dvh and scrolls. Focus moves into the panel, Escape closes and returns focus, the page behind is inert and scroll-locked, and it closes on desktop width. 11 regression tests cover 320, 375, 390, 430, 768 and 1024 px, a short viewport, navigation and Escape.
+- Footer: philosophy line, © 2026, email, LinkedIn, GitHub, résumé and a Site credits link. Credits page (route unchanged) keeps the AI-use disclosure and the course context.
+- Homepage: tighter top spacing, smaller portrait, no repeated name, evidence strip (80%, 100+, 1,000+, all from the résumés and labelled as not simulated), four featured projects with real project images. Reorder Autopilot is featured in place of ShiftSense because ShiftSense has no captured visual in the repository.
+- Consulting page: three engagement rows with approach diagrams and my contribution. Research page: question, method, finding and limits for three studies with their own charts. Recruiter Mode opens on Business Analytics with four projects, reasons, résumé and contact actions. Decision Lab: reset control, clearer controls and readouts; formulas untouched.
+- Wording: defensive client-confidentiality sentence replaced; header and wordmark label fixed for accessibility; research accent colour darkened for contrast.
+- Workflow: checkout and setup-node bumped one major version (not verified against a live run).
