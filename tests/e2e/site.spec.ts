@@ -151,3 +151,32 @@ test('BADM 554 warehouse case: chart, tables, counts and recruiter placement', a
     await expect(page.locator('.match .parts > li a[href="/work/illinois-economic-warehouse"]')).toHaveCount(1)
   }
 })
+
+test('automotive predictive maintenance case: confidential, synthetic visuals labelled, recruiter placement', async ({ page }) => {
+  const res = await page.goto('/work/automotive-predictive-maintenance')
+  expect(res?.status()).toBe(200)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Automotive Predictive Maintenance & Diagnostics Analytics')
+  await expect(page.locator('ol.phases--6 > li')).toHaveCount(6)
+  await expect(page.getByRole('img', { name: /Synthetic example/ })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Confidentiality' })).toBeVisible()
+  // Confidential case: no percentages or large counts anywhere in the page text (client terms are checked by a private audit outside the repo).
+  const text = await page.locator('main').innerText()
+  expect(text).not.toMatch(/\d+(\.\d+)?\s?%/)
+  expect(text).not.toMatch(/\d{1,3},\d{3}/)
+  for (const role of ['supply', 'ba', 'ds']) {
+    await page.goto(`/recruiter?role=${role}`)
+    await expect(page.locator('.match .parts > li a[href="/work/automotive-predictive-maintenance"]')).toHaveCount(1)
+  }
+  await page.goto('/experience')
+  await expect(page.locator('a[href="/work/automotive-predictive-maintenance"]')).toHaveCount(1)
+  await page.goto('/')
+  await expect(page.locator('.feat a[href="/work/illinois-economic-warehouse"]')).toHaveCount(1)
+})
+
+test('automotive case loads directly at phone width without overflow', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 700 })
+  await page.goto('/work/automotive-predictive-maintenance/')
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+  expect(overflow).toBeLessThanOrEqual(0)
+})

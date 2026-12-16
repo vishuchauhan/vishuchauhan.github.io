@@ -97,4 +97,17 @@ What I did:
 - New capability "Data warehousing & SQL" added to the Business analytics and Data analytics role lists. The project now appears in the top four for both roles.
 - Featured on the homepage in place of Reorder Autopilot (still in Projects and the Decision Lab), so the four featured items cover supply chain, analytics, strategy and finance. New result label: "Independently verified".
 - Project and area counts on the home page, Projects page and route metadata now come from `projects.length`.
-- Other work outside the personal account: only `uvineet53/drone_profiling` (2020, collaborator access) and the private `DSRS_Submission_Vishu` are visible. Chicago LEAD (CGI) and the Bosch project have no materials available to me. None were added; flagged for Vishu.
+- Other work outside the personal account: only `uvineet53/drone_profiling` (2020, collaborator access) and the private `DSRS_Submission_Vishu` are visible. Chicago LEAD (CGI) and the automotive diagnostics practicum had no materials available to me. None were added; flagged for Vishu.
+
+
+## Session 5: Round 5, confidential automotive practicum case (2026-12-16)
+
+Vishu's brief (summarised): add his MSBA business-practicum project on automotive predictive maintenance and diagnostics as a case study under a signed NDA. Refer to the client only as "a global automotive technology company"; publish no client name, vehicles, data, codes, relationships, findings, proprietary methods, screenshots, deliverables or numbers; keep the source files out of the repository and its history; draft the public text for his approval before committing; use only original, clearly synthetic visuals; no redesign.
+
+What I did:
+- Reviewed the project files in a private folder outside the repository. Nothing from them was copied into the site or its history.
+- Drafted the public text and sent it for approval. Vishu approved it and confirmed every contribution line. The page uses that text, with a generic six-step workflow and a six-node network of invented faults ("Fault A" to "Fault F"), both labelled synthetic.
+- I first added a paragraph that was not in the approved draft, then removed it so the page matches the approved text.
+- Existing public text conflicted with the NDA standard: the experience entry and all four résumé PDFs carried client figures and specifics. With Vishu's approval, both now use the approved neutral wording. The PDFs were edited with true redaction and their previews regenerated.
+- The Round 4 log entry had named the client in one sentence. The current file is corrected. That sentence remains in the already-published Round 4 commit, which was not rewritten (Vishu's no-rewrite rule); flagged to him.
+- Integration: Business & data analytics; Recruiter Mode relevance for Supply chain & operations, Business analytics and Data analytics; linked from the existing experience entry (no duplicate); not featured, because the featured cards each show a verifiable result and this case deliberately has none. BADM 554 stays featured.

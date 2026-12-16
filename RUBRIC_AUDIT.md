@@ -49,3 +49,13 @@ Status as of round 1 (2026-12-16, before review). Deadline: Thursday 17 December
 | Thoroughness (40) | Analytics now has a data-engineering case (star schema, data contract, independent verification). Counts are computed, so they cannot drift. |
 | Accuracy and attribution (20) | Every figure traced to a team output file in CONTENT_SOURCES.md; teammates credited by role; the private course repository is not linked; AI use disclosed. |
 | Commit and PR history (20) | Round 4 is a separate branch and pull request on top of the merged Round 3 PR. |
+
+
+## Round 5 changes (2026-12-16)
+
+| Criterion | Change |
+|---|---|
+| Work items (40) | 16 items. New: Automotive Predictive Maintenance & Diagnostics Analytics (client practicum, published at NDA-safe scope with Vishu's approval). |
+| Accuracy and attribution (20) | Individual contribution confirmed by Vishu; teammates' workstreams acknowledged but not described; illustrative visuals labelled synthetic. Experience entry and résumés no longer carry client figures. |
+| Professional polish (80) / desktop & mobile (10) | Case checked at 1440 and 390 px; no overflow at 320 px. |
+| Commit and PR history (20) | Round 5 is a separate branch and pull request on top of the merged Round 4 PR. |

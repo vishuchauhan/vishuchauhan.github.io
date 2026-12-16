@@ -58,3 +58,11 @@ Screenshots were reviewed at 1440 px (home, IBC case, Decision Lab) and 390 px (
 - Lighthouse (mobile) on `/work/illinois-economic-warehouse`: performance 97, accessibility 100, best practices 100, SEO 100.
 - Visual check: case page at 1440 px and 390 px, featured card on the home page (screenshots delivered in chat).
 - Not run this round: Firefox/WebKit, screen reader.
+
+
+## Round 5 (2026-12-16), actual results
+
+- Unit tests: 4 of 4 pass. Production build: passes, 29 routes prerendered.
+- Playwright (system Chrome): 54 of 54 pass, including two new tests. The automotive case returns 200 on direct load, shows the approved heading, the six-step workflow, the labelled synthetic network and the confidentiality section, and contains no percentages or large counts. It appears in the Supply chain, Business analytics and Data analytics Recruiter views and is linked once from Experience, and BADM 554 is still featured. At 320 px with a trailing-slash direct load, there is no horizontal overflow. The 11 mobile-menu tests and footer test still pass.
+- Confidentiality audit: a private term list (kept outside the repository) was checked against every tracked file, the built site and the text layer of all four résumé PDFs. Zero hits in the current tree. In history, the client name appears in one sentence of the Round 4 AGENT_LOG.md, not rewritten.
+- Not run: Firefox/WebKit, screen reader, Lighthouse on the new page.

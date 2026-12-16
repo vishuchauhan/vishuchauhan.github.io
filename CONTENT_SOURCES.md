@@ -86,3 +86,8 @@ All images are my own project outputs: repository charts and screenshots, or cap
 - The IBC final deck and every client-specific finding.
 - Research notes produced while building the site, which stay outside this repository.
 - The CampusAtlas raw dataset, which includes street addresses. Only aggregates appear.
+
+
+## Client practicum: automotive predictive maintenance (Round 5)
+
+All public text on `/work/automotive-predictive-maintenance`, in the Experience entry and in the résumé bullets is the wording Vishu approved on 2026-12-16. No figure, chart, file or term from the project materials is used. The two diagrams are original and drawn from invented data.

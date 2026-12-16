@@ -307,3 +307,5 @@
 .readout dd { color: var(--ink); font-size: clamp(1.3rem, 2.4vw, 1.7rem); }
 .verdict { font-size: 1.02rem; line-height: 1.5; }
 .table-wrap { overflow-x: auto; }
+@media (min-width: 860px) { .phases--6 { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.synthetic-tag { display: inline-block; font-size: .78rem; font-weight: 600; color: var(--ink); border: 1px dashed var(--graphite); padding: .1rem .45rem; margin-bottom: .4rem; }

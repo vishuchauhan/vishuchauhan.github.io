@@ -35,3 +35,4 @@ Last updated: 2026-12-16, Round 3.
 - Delivered as a bundle with branch `round-3` based on the published main (2eac5ac). Vishu pushes it and opens a pull request.
 - Open: Firefox/WebKit/screen-reader checks, workflow action versions unverified, rotate the exposed NewsAPI key in the old repositories, ShiftSense and BodyStory visuals, final submission links.
 - Round 4: BADM 554 Illinois economic warehouse case study (15 work items), featured on the home page; dynamic project counts; 51 Playwright tests pass. See AGENT_LOG.md Session 4.
+- Round 5: confidential automotive predictive maintenance case (approved public text, synthetic visuals only), experience entry and résumés cleaned of client specifics; 16 work items; 54 Playwright tests pass. See AGENT_LOG.md Session 5.
