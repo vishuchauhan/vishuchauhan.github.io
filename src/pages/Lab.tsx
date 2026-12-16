@@ -43,8 +43,8 @@ function SupplierSlipped() {
   const [latestLt, setLt] = useState(SKU1003.latestLt)
   const [latestPrice, setPrice] = useState(SKU1003.latestPrice)
   const [z, setZ] = useState(1.65)
-  const [premium, setPremium] = useState(6.7)
   const priceMean = SKU1003.history.reduce((s, h) => s + h.price, 0) / SKU1003.history.length
+  const [premium, setPremium] = useState(+((SKU1003.backupUnitCost / priceMean - 1) * 100).toFixed(2))
   const r = reorder({ ...SKU1003, latestLt, latestPrice, z, zThreshold: 2, backupUnitCost: priceMean * (1 + premium / 100) })
   const stay = r.stayIncremental, sw = r.switchCost
   const better = stay <= sw ? 'stay' : 'switch'
@@ -56,7 +56,7 @@ function SupplierSlipped() {
         <Slider label="Unit price" value={latestPrice} min={4.5} max={5.2} step={0.01} onChange={setPrice} fmt={(v) => `$${v.toFixed(2)}`} />
         <h3>Policy</h3>
         <Slider label="Service level z" value={z} min={1.0} max={2.6} step={0.05} onChange={setZ} fmt={(v) => `${v.toFixed(2)} (${(100 * N(v)).toFixed(1)}% cycle service)`} />
-        <Slider label="Backup supplier premium" value={premium} min={0} max={15} step={0.1} onChange={setPremium} fmt={(v) => `${v.toFixed(1)}%`} />
+        <Slider label="Backup supplier premium" value={premium} min={0} max={15} step={0.01} onChange={setPremium} fmt={(v) => `${v.toFixed(1)}%`} />
         <p className="muted" style={{ fontSize: '.8rem', margin: 0 }}>Part: SKU-1003, steel base plate. History: 17 earlier purchase orders from the repository's synthetic dataset, averaging {r.ltMean.toFixed(1)} days at ${r.priceMean.toFixed(2)}.</p>
       </div>
       <div>
