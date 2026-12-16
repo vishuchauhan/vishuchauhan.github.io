@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { usePageMeta } from '../components/usePageMeta'
 import { TitleBlock } from '../components/TitleBlock'
 import { roles } from '../content/capabilities'
-import { bySlug } from '../content/projects'
+import { bySlug, projectCountWord } from '../content/projects'
 import { categoryLabel } from '../content/types'
 import { featured, visuals } from '../content/visuals'
 
@@ -82,7 +82,7 @@ export default function Home() {
       <section className="section wrap" aria-labelledby="sel-title">
         <div className="section__head">
           <h2 id="sel-title">Featured work</h2>
-          <p>Four projects, each with the evidence it produced. Results are labelled by what they are: simulated, synthetic benchmark or out-of-sample.</p>
+          <p>Four projects, each with the evidence it produced. Results are labelled by what they are: simulated, synthetic benchmark, out-of-sample or independently verified on public data.</p>
         </div>
         <ul className="feat" role="list">
           {featured.map((f) => {
@@ -103,7 +103,7 @@ export default function Home() {
             )
           })}
         </ul>
-        <p className="more-link"><Link to="/consulting">Consulting engagements</Link> · <Link to="/projects">All fourteen work items</Link> · <Link to="/research">Quantitative research</Link></p>
+        <p className="more-link"><Link to="/consulting">Consulting engagements</Link> · <Link to="/projects">All {projectCountWord} work items</Link> · <Link to="/research">Quantitative research</Link></p>
       </section>
 
       <section className="section section--rule wrap home-split">

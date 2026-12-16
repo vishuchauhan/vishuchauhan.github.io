@@ -17,7 +17,7 @@
  {
   "path": "/projects",
   "title": "Selected projects",
-  "description": "Fourteen work items across supply chain, strategy, analytics, AI and finance."
+  "description": "Fifteen work items across supply chain, strategy, analytics, AI and finance."
  },
  {
   "path": "/research",
@@ -98,6 +98,11 @@
   "path": "/work/oil-market-beauty-contest",
   "title": "The oil market beauty contest",
   "description": "Does extreme speculative positioning predict WTI crude reversals? 651 weeks of CFTC, EIA and FRED data, tested out of sample."
+ },
+ {
+  "path": "/work/illinois-economic-warehouse",
+  "title": "Which Illinois industries should small-business support target first?",
+  "description": "A three-source federal data warehouse (Census BDS, BLS QCEW, Census ABS) for a state economic development agency, independently verified, with a SQL decision rule and sensitivity tests."
  },
  {
   "path": "/work/campusatlas",

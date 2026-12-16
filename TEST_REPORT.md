@@ -48,3 +48,13 @@ Screenshots were reviewed at 1440 px (home, IBC case, Decision Lab) and 390 px (
 - Lighthouse (mobile preset, local preview): home 100/100/100/100 (performance, accessibility, best practices, SEO); consulting 99/100/100/100; research 99/100/100/100 after a contrast fix; Decision Lab (supplier demo) 88/100/100/100; recruiter, contact and one case study 100/100/100/100. One early home run scored 97 for accessibility because contrast was sampled mid-animation; the route fade was changed to movement only and three later runs scored 100.
 - Not performed: Firefox and WebKit (no browsers installed in the sandbox, and downloads are blocked), a screen-reader walkthrough, real-device testing other than Vishu's own phone report, and verification of the updated workflow action versions on GitHub.
 - The mobile-menu tests were written against the fixed implementation; they were not run against the broken one.
+
+
+## Round 4 (2026-12-16), actual results
+
+- Unit tests: 4 of 4 pass.
+- Production build: passes, 28 routes prerendered (one new case study).
+- Playwright (system Chrome): 51 of 51 pass. That is 49 site tests (one more route, automatically included in the per-route load and overflow test) plus one new test: the BADM 554 case renders its chart and three tables, does not link the private repository, the Projects lede and the home-page link state the live project count, and the case appears in the Business analytics and Data analytics Recruiter views. The 11 mobile-menu tests still pass.
+- Lighthouse (mobile) on `/work/illinois-economic-warehouse`: performance 97, accessibility 100, best practices 100, SEO 100.
+- Visual check: case page at 1440 px and 390 px, featured card on the home page (screenshots delivered in chat).
+- Not run this round: Firefox/WebKit, screen reader.

@@ -113,6 +113,20 @@ export const projects: Project[] = [
     headline: 'A +9.19 pp in-sample signal fell to −0.57 pp on the full sample; no model beat the historical mean out of sample.',
   },
   {
+    slug: 'illinois-economic-warehouse',
+    title: 'Which Illinois industries should small-business support target first?',
+    summary: 'A three-source federal data warehouse (Census BDS, BLS QCEW, Census ABS) for a state economic development agency, independently verified, with a SQL decision rule and sensitivity tests.',
+    category: 'analytics',
+    kind: 'academic',
+    period: 'Sep–Dec 2026',
+    role: 'Built the Census BDS pipeline; led warehouse integration, independent verification and the final analysis',
+    team: 'Three-person team project (BADM 554, Illinois MSBA)',
+    stack: ['Python', 'DuckDB', 'SQL', 'Star schema', 'pandas', 'BigQuery'],
+    fit: { ba: 3, ds: 3, consulting: 1, finance: 1 },
+    evidence: ['data-engineering', 'validation', 'reconciliation', 'prioritization', 'storytelling'],
+    headline: 'Restoring five sectors missing from an early export changed the top-two recommendation; 110 of 110 independent checks passed.',
+  },
+  {
     slug: 'campusatlas',
     title: 'CampusAtlas: where your housing budget goes furthest',
     summary: 'An interactive research site on 35,442 home sales near 11 universities, with every figure computed in the browser and checked against an independent pandas build.',
@@ -233,3 +247,10 @@ export const bySlug = Object.fromEntries(projects.map((p) => [p.slug, p]))
 export const consultingSlugs = ['ibc-industrial-manufacturer', 'avilux-drone-delivery', 'augury-india-gtm']
 export const researchSlugs = ['oil-market-beauty-contest', 'capex-alpha', 'microstructure-veto', 'expiry-gamma-field', 'supply-chain-gnn', 'market-regimes-options']
 export const productSlugs = ['omnipart-recon', 'shiftsense', 'reorder-autopilot', 'campusatlas', 'bodystory']
+
+const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty']
+/** Project count in words, derived from the list above so no page hardcodes it. */
+export const projectCountWord = words[projects.length] ?? String(projects.length)
+export const projectCountTitle = projectCountWord.charAt(0).toUpperCase() + projectCountWord.slice(1)
+export const areaCount = new Set(projects.map((p) => p.category)).size
+export const areaCountWord = words[areaCount] ?? String(areaCount)

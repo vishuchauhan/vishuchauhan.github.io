@@ -8,6 +8,7 @@ import ReorderAutopilot from './ReorderAutopilot'
 import OilMarket from './OilMarket'
 import CampusAtlas from './CampusAtlas'
 import BodyStory from './BodyStory'
+import IllinoisWarehouse from './IllinoisWarehouse'
 import { CapexAlpha, MicrostructureVeto, ExpiryGamma, SupplyChainGNN, RegimesOptions } from './Research'
 
 export const caseBodies: Record<string, ComponentType> = {
@@ -18,6 +19,7 @@ export const caseBodies: Record<string, ComponentType> = {
   shiftsense: ShiftSense,
   'reorder-autopilot': ReorderAutopilot,
   'oil-market-beauty-contest': OilMarket,
+  'illinois-economic-warehouse': IllinoisWarehouse,
   campusatlas: CampusAtlas,
   bodystory: BodyStory,
   'capex-alpha': CapexAlpha,

@@ -16,7 +16,7 @@ This site is also my ACCY 593 graduate personal portfolio assignment, Fall 2026.
 | About | `/about` |
 | Professional experience | `/experience` |
 | Consulting and strategy | `/consulting` |
-| Selected projects (all 14 work items, filterable) | `/projects` |
+| Selected projects (all work items, filterable; the count is computed from `src/content/projects.ts`) | `/projects` |
 | Quantitative research | `/research` |
 | Case studies | `/work/:slug` |
 | Interactive Decision Lab (4 demos) | `/lab`, `/lab/:demo` |

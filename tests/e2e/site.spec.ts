@@ -130,3 +130,24 @@ test('decision lab reset restores defaults', async ({ page }) => {
   await page.getByRole('button', { name: 'Reset to defaults' }).click()
   expect(await page.locator('#lead-time-days-').inputValue()).toBe(before)
 })
+
+test('BADM 554 warehouse case: chart, tables, counts and recruiter placement', async ({ page }) => {
+  await page.goto('/work/illinois-economic-warehouse')
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Illinois industries')
+  const chart = page.locator('img[src="/img/il-employment-ranking.svg"]')
+  await chart.scrollIntoViewIfNeeded()
+  await expect.poll(() => chart.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth)).toBeGreaterThan(0)
+  await expect(page.locator('table.data')).toHaveCount(3)
+  await expect(page.getByRole('cell', { name: '110 of 110' })).toBeVisible()
+  await expect(page.locator('a[href*="Business-Analytics-at-Gies"]')).toHaveCount(0)
+  await page.goto('/projects')
+  const n = await page.locator('main .parts > li').count()
+  const words = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen']
+  await expect(page.locator('.lede').first()).toContainText(new RegExp(`^${words[n]}`, 'i'))
+  await page.goto('/')
+  await expect(page.locator('a[href="/projects"]', { hasText: `All ${words[n]} work items` })).toBeVisible()
+  for (const role of ['ba', 'ds']) {
+    await page.goto(`/recruiter?role=${role}`)
+    await expect(page.locator('.match .parts > li a[href="/work/illinois-economic-warehouse"]')).toHaveCount(1)
+  }
+})

@@ -1,11 +1,11 @@
 // Builds scripts/routes.json from the content files, so the route list never drifts from the site.
 import { writeFileSync } from 'node:fs'
-import { projects } from '../src/content/projects.ts'
+import { projects, projectCountTitle } from '../src/content/projects.ts'
 const fixed = [
   ['/about', 'About', 'Mechanical engineer, automotive quality operations, MBA (finance) and MS Business Analytics at Illinois.'],
   ['/experience', 'Experience', 'Consulting roles, automotive operations experience, education and hackathons.'],
   ['/consulting', 'Consulting and strategy', 'Client engagements for an industrial manufacturer and AviLux, and an independent market-entry case.'],
-  ['/projects', 'Selected projects', 'Fourteen work items across supply chain, strategy, analytics, AI and finance.'],
+  ['/projects', 'Selected projects', `${projectCountTitle} work items across supply chain, strategy, analytics, AI and finance.`],
   ['/research', 'Quantitative research', 'Finance and market studies written up like working papers, including negative results.'],
   ['/lab', 'Decision Lab', 'Interactive versions of the analytical methods behind my projects.'],
   ['/lab/supplier-slipped', 'Decision Lab: Supplier slipped?', 'Safety stock, reorder point and the stay-or-switch decision when a supplier slips.'],
